@@ -1,0 +1,27 @@
+# .gitignore
+
+# Ignora caches do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignora ambientes virtuais
+venv/
+.venv/
+env/
+.env
+
+# Ignora arquivos de sistema (Mac e Windows)
+.DS_Store
+Thumbs.db
+
+# Ignora TODOS os arquivos dentro de data/processed/
+# Isso força você a recriar os resultados, o que é uma boa prática
+/data/processed/*
+
+# MAS, não ignore o arquivo .gitkeep (para que a pasta exista)
+!/data/processed/.gitkeep
+
+# Não ignore os dados brutos (eles são a fonte!)
+!/data/raw/.gitkeep
